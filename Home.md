@@ -1,3 +1,3 @@
 # Welcome to the Quackems-Minecraft-End-Update wiki!
 
-## This mod's wiki will be updated soon!
+Check pages on the right to get started!
